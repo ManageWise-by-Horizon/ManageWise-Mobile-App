@@ -1,0 +1,654 @@
+import React, { useState, useEffect } from 'react';
+import {
+  View,
+  Text,
+  StyleSheet,
+  ScrollView,
+  TouchableOpacity,
+  SafeAreaView,
+  Alert,
+  ActivityIndicator,
+} from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { Card, CardHeader, CardTitle, CardContent } from '../../../components/ui/card';
+import { Button } from '../../../components/ui/button';
+import { Badge } from '../../../components/ui/badge';
+import { MODERN_GRADIENTS, GLASSMORPHISM, MODERN_SHADOWS, MODERN_SHAPES } from '../../../styles/modern-theme';
+import { createApiUrl } from '../../../../infrastructure/services/api-config';
+
+interface Meeting {
+  id: string;
+  title: string;
+  type: 'daily' | 'planning' | 'review' | 'retrospective';
+  date: string;
+  time: string;
+  duration: number;
+  sprintId?: string;
+  projectId: string;
+  attendees: string[];
+  status: 'scheduled' | 'completed' | 'cancelled';
+  aiGenerated: boolean;
+}
+
+interface CalendarDay {
+  date: Date;
+  day: number;
+  month: number;
+  year: number;
+  isCurrentMonth: boolean;
+  isToday: boolean;
+  meetings: Meeting[];
+}
+
+const MEETING_TYPES = {
+  daily: { icon: 'sunny-outline', label: 'Daily Standup', gradient: MODERN_GRADIENTS.info },
+  planning: { icon: 'calendar-outline', label: 'Sprint Planning', gradient: MODERN_GRADIENTS.primary },
+  review: { icon: 'eye-outline', label: 'Sprint Review', gradient: MODERN_GRADIENTS.success },
+  retrospective: { icon: 'analytics-outline', label: 'Retrospective', gradient: MODERN_GRADIENTS.warning },
+};
+
+const MONTHS = [
+  'Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio',
+  'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'
+];
+
+const DAYS = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+
+export default function CalendarScreen() {
+  const [currentDate, setCurrentDate] = useState(new Date());
+  const [selectedDate, setSelectedDate] = useState<Date | null>(null);
+  const [meetings, setMeetings] = useState<Meeting[]>([]);
+  const [calendarDays, setCalendarDays] = useState<CalendarDay[]>([]);
+  const [loading, setLoading] = useState(false);
+  const [generating, setGenerating] = useState(false);
+
+  useEffect(() => {
+    loadMeetings();
+  }, []);
+
+  useEffect(() => {
+    generateCalendarDays();
+  }, [currentDate, meetings]);
+
+  const loadMeetings = async () => {
+    try {
+      setLoading(true);
+      const response = await fetch(createApiUrl('/meetings'));
+      const data = await response.json();
+      setMeetings(data);
+    } catch (error) {
+      console.error('Error loading meetings:', error);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const generateCalendarDays = () => {
+    const year = currentDate.getFullYear();
+    const month = currentDate.getMonth();
+    const firstDay = new Date(year, month, 1);
+    const lastDay = new Date(year, month + 1, 0);
+    const prevMonthLastDay = new Date(year, month, 0);
+
+    const days: CalendarDay[] = [];
+    const today = new Date();
+
+    // Previous month days
+    const firstDayOfWeek = firstDay.getDay();
+    for (let i = firstDayOfWeek - 1; i >= 0; i--) {
+      const date = new Date(year, month, -i);
+      days.push({
+        date,
+        day: date.getDate(),
+        month: date.getMonth(),
+        year: date.getFullYear(),
+        isCurrentMonth: false,
+        isToday: false,
+        meetings: getMeetingsForDate(date),
+      });
+    }
+
+    // Current month days
+    for (let day = 1; day <= lastDay.getDate(); day++) {
+      const date = new Date(year, month, day);
+      days.push({
+        date,
+        day,
+        month,
+        year,
+        isCurrentMonth: true,
+        isToday: date.toDateString() === today.toDateString(),
+        meetings: getMeetingsForDate(date),
+      });
+    }
+
+    // Next month days
+    const remainingDays = 42 - days.length;
+    for (let day = 1; day <= remainingDays; day++) {
+      const date = new Date(year, month + 1, day);
+      days.push({
+        date,
+        day,
+        month: month + 1,
+        year,
+        isCurrentMonth: false,
+        isToday: false,
+        meetings: getMeetingsForDate(date),
+      });
+    }
+
+    setCalendarDays(days);
+  };
+
+  const getMeetingsForDate = (date: Date): Meeting[] => {
+    return meetings.filter(meeting => {
+      const meetingDate = new Date(meeting.date);
+      return meetingDate.toDateString() === date.toDateString();
+    });
+  };
+
+  const generateAIMeetings = async () => {
+    Alert.alert(
+      'Generar Reuniones con IA',
+      '¿Deseas que la IA genere automáticamente las reuniones de Scrum para el próximo sprint?',
+      [
+        { text: 'Cancelar', style: 'cancel' },
+        {
+          text: 'Generar',
+          onPress: async () => {
+            try {
+              setGenerating(true);
+              
+              // Simular generación con IA
+              const newMeetings: Meeting[] = [];
+              const startDate = new Date();
+              startDate.setDate(startDate.getDate() + 1);
+
+              // Daily Standup - 10 reuniones (lunes a viernes, 2 semanas)
+              for (let i = 0; i < 10; i++) {
+                const meetingDate = new Date(startDate);
+                meetingDate.setDate(startDate.getDate() + i);
+                
+                // Saltar fines de semana
+                if (meetingDate.getDay() === 0 || meetingDate.getDay() === 6) continue;
+
+                newMeetings.push({
+                  id: `meeting-daily-${i}`,
+                  title: 'Daily Standup',
+                  type: 'daily',
+                  date: meetingDate.toISOString(),
+                  time: '09:00',
+                  duration: 15,
+                  projectId: 'project-1',
+                  attendees: ['user-1', 'user-2', 'user-3'],
+                  status: 'scheduled',
+                  aiGenerated: true,
+                });
+              }
+
+              // Sprint Planning
+              newMeetings.push({
+                id: 'meeting-planning-1',
+                title: 'Sprint Planning - Sprint 2',
+                type: 'planning',
+                date: startDate.toISOString(),
+                time: '10:00',
+                duration: 120,
+                sprintId: 'sprint-2',
+                projectId: 'project-1',
+                attendees: ['user-1', 'user-2', 'user-3', 'user-4'],
+                status: 'scheduled',
+                aiGenerated: true,
+              });
+
+              // Sprint Review
+              const reviewDate = new Date(startDate);
+              reviewDate.setDate(startDate.getDate() + 13);
+              newMeetings.push({
+                id: 'meeting-review-1',
+                title: 'Sprint Review - Sprint 2',
+                type: 'review',
+                date: reviewDate.toISOString(),
+                time: '14:00',
+                duration: 90,
+                sprintId: 'sprint-2',
+                projectId: 'project-1',
+                attendees: ['user-1', 'user-2', 'user-3', 'user-4', 'user-5'],
+                status: 'scheduled',
+                aiGenerated: true,
+              });
+
+              // Retrospective
+              const retroDate = new Date(startDate);
+              retroDate.setDate(startDate.getDate() + 13);
+              retroDate.setHours(16, 0, 0);
+              newMeetings.push({
+                id: 'meeting-retro-1',
+                title: 'Retrospectiva - Sprint 2',
+                type: 'retrospective',
+                date: retroDate.toISOString(),
+                time: '16:00',
+                duration: 60,
+                sprintId: 'sprint-2',
+                projectId: 'project-1',
+                attendees: ['user-1', 'user-2', 'user-3'],
+                status: 'scheduled',
+                aiGenerated: true,
+              });
+
+              // Guardar en backend
+              for (const meeting of newMeetings) {
+                await fetch(createApiUrl('/meetings'), {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify(meeting),
+                });
+              }
+
+              await loadMeetings();
+              Alert.alert('¡Éxito!', `Se generaron ${newMeetings.length} reuniones automáticamente.`);
+            } catch (error) {
+              Alert.alert('Error', 'No se pudieron generar las reuniones.');
+            } finally {
+              setGenerating(false);
+            }
+          },
+        },
+      ]
+    );
+  };
+
+  const previousMonth = () => {
+    setCurrentDate(new Date(currentDate.getFullYear(), currentDate.getMonth() - 1, 1));
+  };
+
+  const nextMonth = () => {
+    setCurrentDate(new Date(currentDate.getFullYear(), currentDate.getMonth() + 1, 1));
+  };
+
+  const renderCalendarHeader = () => (
+    <View style={[styles.header, MODERN_SHAPES.extraRounded]}>
+      <View style={styles.headerGradient}>
+        <View style={styles.headerContent}>
+          <TouchableOpacity onPress={previousMonth} style={styles.navButton}>
+            <Ionicons name="chevron-back" size={24} color="#FFF" />
+          </TouchableOpacity>
+          
+          <View style={styles.headerCenter}>
+            <Text style={styles.monthText}>
+              {MONTHS[currentDate.getMonth()]} {currentDate.getFullYear()}
+            </Text>
+            {generating && <ActivityIndicator color="#FFF" size="small" style={{ marginLeft: 8 }} />}
+          </View>
+
+          <TouchableOpacity onPress={nextMonth} style={styles.navButton}>
+            <Ionicons name="chevron-forward" size={24} color="#FFF" />
+          </TouchableOpacity>
+        </View>
+
+        <TouchableOpacity
+          onPress={generateAIMeetings}
+          disabled={generating}
+          style={[styles.aiButton, styles.glassEffect, MODERN_SHAPES.pill]}
+        >
+          <Ionicons name="sparkles" size={20} color="#FFF" />
+          <Text style={styles.aiButtonText}>Generar con IA</Text>
+        </TouchableOpacity>
+      </View>
+    </View>
+  );
+
+  const renderDaysOfWeek = () => (
+    <View style={styles.daysOfWeek}>
+      {DAYS.map((day, index) => (
+        <View key={index} style={styles.dayOfWeekCell}>
+          <Text style={styles.dayOfWeekText}>{day}</Text>
+        </View>
+      ))}
+    </View>
+  );
+
+  const renderCalendarGrid = () => (
+    <View style={styles.calendarGrid}>
+      {calendarDays.map((calendarDay, index) => (
+        <TouchableOpacity
+          key={index}
+          style={[
+            styles.dayCell,
+            calendarDay.isToday && styles.todayCell,
+            selectedDate?.toDateString() === calendarDay.date.toDateString() && styles.selectedCell,
+          ]}
+          onPress={() => setSelectedDate(calendarDay.date)}
+        >
+          <Text
+            style={[
+              styles.dayNumber,
+              !calendarDay.isCurrentMonth && styles.otherMonthDay,
+              calendarDay.isToday && styles.todayText,
+            ]}
+          >
+            {calendarDay.day}
+          </Text>
+          
+          {calendarDay.meetings.length > 0 && (
+            <View style={styles.meetingIndicators}>
+              {calendarDay.meetings.slice(0, 3).map((meeting, idx) => (
+                <View
+                  key={idx}
+                  style={[
+                    styles.meetingDot,
+                    { backgroundColor: MEETING_TYPES[meeting.type].gradient.colors[0] },
+                  ]}
+                />
+              ))}
+            </View>
+          )}
+        </TouchableOpacity>
+      ))}
+    </View>
+  );
+
+  const renderMeetingsList = () => {
+    const dayMeetings = selectedDate ? getMeetingsForDate(selectedDate) : [];
+    
+    if (!selectedDate) {
+      return (
+        <Card style={styles.emptyCard}>
+          <CardContent>
+            <Ionicons name="calendar-outline" size={48} color="#CBD5E1" style={styles.emptyIcon} />
+            <Text style={styles.emptyText}>Selecciona un día para ver las reuniones</Text>
+          </CardContent>
+        </Card>
+      );
+    }
+
+    if (dayMeetings.length === 0) {
+      return (
+        <Card style={styles.emptyCard}>
+          <CardContent>
+            <Ionicons name="checkmark-circle-outline" size={48} color="#10B981" style={styles.emptyIcon} />
+            <Text style={styles.emptyText}>No hay reuniones programadas</Text>
+          </CardContent>
+        </Card>
+      );
+    }
+
+    return (
+      <View style={styles.meetingsList}>
+        <Text style={styles.meetingsTitle}>
+          Reuniones del {selectedDate.getDate()} de {MONTHS[selectedDate.getMonth()]}
+        </Text>
+        {dayMeetings.map((meeting) => {
+          const meetingType = MEETING_TYPES[meeting.type];
+          return (
+            <View
+              key={meeting.id}
+              style={[styles.meetingCard, MODERN_SHAPES.rounded, MODERN_SHADOWS.md, { backgroundColor: meetingType.gradient.colors[0] }]}
+            >
+              <View style={styles.meetingIconContainer}>
+                <Ionicons name={meetingType.icon as any} size={24} color="#FFF" />
+              </View>
+              
+              <View style={styles.meetingContent}>
+                <View style={styles.meetingHeader}>
+                  <Text style={styles.meetingTitle}>{meeting.title}</Text>
+                  {meeting.aiGenerated && (
+                    <View style={[styles.aiBadge, styles.glassEffect]}>
+                      <Ionicons name="sparkles" size={12} color="#FFF" />
+                      <Text style={styles.aiText}>IA</Text>
+                    </View>
+                  )}
+                </View>
+                
+                <View style={styles.meetingDetails}>
+                  <View style={styles.meetingDetailRow}>
+                    <Ionicons name="time-outline" size={16} color="rgba(255,255,255,0.9)" />
+                    <Text style={styles.meetingDetailText}>
+                      {meeting.time} - {meeting.duration} min
+                    </Text>
+                  </View>
+                  
+                  <View style={styles.meetingDetailRow}>
+                    <Ionicons name="people-outline" size={16} color="rgba(255,255,255,0.9)" />
+                    <Text style={styles.meetingDetailText}>
+                      {meeting.attendees.length} participantes
+                    </Text>
+                  </View>
+                </View>
+              </View>
+            </View>
+          );
+        })}
+      </View>
+    );
+  };
+
+  if (loading) {
+    return (
+      <SafeAreaView style={styles.container}>
+        <ActivityIndicator size="large" color="#6366F1" style={styles.loader} />
+      </SafeAreaView>
+    );
+  }
+
+  return (
+    <SafeAreaView style={styles.container}>
+      <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
+        {renderCalendarHeader()}
+        
+        <View style={styles.calendarContainer}>
+          {renderDaysOfWeek()}
+          {renderCalendarGrid()}
+        </View>
+
+        <View style={styles.meetingsSection}>
+          {renderMeetingsList()}
+        </View>
+      </ScrollView>
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#F8FAFC',
+  },
+  scrollView: {
+    flex: 1,
+  },
+  loader: {
+    marginTop: 100,
+  },
+  header: {
+    margin: 16,
+    overflow: 'hidden',
+    backgroundColor: '#6366F1',
+  },
+  headerGradient: {
+    padding: 20,
+  },
+  headerContent: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 16,
+  },
+  headerCenter: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  navButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: 'rgba(255,255,255,0.2)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  monthText: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    color: '#FFF',
+  },
+  aiButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 12,
+    paddingHorizontal: 20,
+    gap: 8,
+  },
+  glassEffect: {
+    backgroundColor: 'rgba(255, 255, 255, 0.2)',
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.3)',
+  },
+  aiButtonText: {
+    color: '#FFF',
+    fontSize: 14,
+    fontWeight: '600',
+  },
+  calendarContainer: {
+    backgroundColor: '#FFF',
+    margin: 16,
+    marginTop: 0,
+    borderRadius: 24,
+    padding: 16,
+    ...MODERN_SHADOWS.md,
+  },
+  daysOfWeek: {
+    flexDirection: 'row',
+    marginBottom: 12,
+  },
+  dayOfWeekCell: {
+    flex: 1,
+    alignItems: 'center',
+    paddingVertical: 8,
+  },
+  dayOfWeekText: {
+    fontSize: 12,
+    fontWeight: '600',
+    color: '#64748B',
+  },
+  calendarGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+  },
+  dayCell: {
+    width: '14.28%',
+    aspectRatio: 1,
+    padding: 4,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: 12,
+  },
+  todayCell: {
+    backgroundColor: '#EEF2FF',
+  },
+  selectedCell: {
+    backgroundColor: '#6366F1',
+  },
+  dayNumber: {
+    fontSize: 14,
+    fontWeight: '500',
+    color: '#1E293B',
+  },
+  otherMonthDay: {
+    color: '#CBD5E1',
+  },
+  todayText: {
+    color: '#6366F1',
+    fontWeight: 'bold',
+  },
+  meetingIndicators: {
+    flexDirection: 'row',
+    gap: 2,
+    marginTop: 2,
+  },
+  meetingDot: {
+    width: 4,
+    height: 4,
+    borderRadius: 2,
+  },
+  meetingsSection: {
+    padding: 16,
+    paddingTop: 0,
+  },
+  meetingsTitle: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#1E293B',
+    marginBottom: 16,
+  },
+  emptyCard: {
+    padding: 32,
+    alignItems: 'center',
+    borderRadius: 24,
+  },
+  emptyIcon: {
+    marginBottom: 12,
+  },
+  emptyText: {
+    fontSize: 14,
+    color: '#64748B',
+    textAlign: 'center',
+  },
+  meetingsList: {
+    gap: 12,
+  },
+  meetingCard: {
+    flexDirection: 'row',
+    padding: 16,
+    overflow: 'hidden',
+  },
+  meetingIconContainer: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    backgroundColor: 'rgba(255,255,255,0.2)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: 12,
+  },
+  meetingContent: {
+    flex: 1,
+  },
+  meetingHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 8,
+  },
+  meetingTitle: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#FFF',
+    flex: 1,
+  },
+  aiBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    borderRadius: 12,
+    gap: 4,
+  },
+  aiText: {
+    fontSize: 10,
+    fontWeight: '600',
+    color: '#FFF',
+  },
+  meetingDetails: {
+    gap: 6,
+  },
+  meetingDetailRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+  },
+  meetingDetailText: {
+    fontSize: 13,
+    color: 'rgba(255,255,255,0.9)',
+  },
+});

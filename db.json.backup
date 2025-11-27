@@ -1,0 +1,2310 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "email": "john.doe@example.com",
+      "name": "John Doe",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=john",
+      "role": "admin",
+      "subscription": "premium",
+      "resume": "Experienced project manager with 10+ years in agile methodologies",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "user-2",
+      "email": "jane.smith@example.com",
+      "name": "Jane Smith",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=jane",
+      "role": "manager",
+      "subscription": "pro",
+      "resume": "Senior developer specializing in React and Node.js",
+      "createdAt": "2024-01-02T00:00:00.000Z",
+      "updatedAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "user-3",
+      "email": "mike.johnson@example.com",
+      "name": "Mike Johnson",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=mike",
+      "role": "developer",
+      "subscription": "basic",
+      "resume": "Full-stack developer with expertise in mobile applications",
+      "createdAt": "2024-01-03T00:00:00.000Z",
+      "updatedAt": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "id": "user-4",
+      "email": "sarah.wilson@example.com",
+      "name": "Sarah Wilson",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=sarah",
+      "role": "designer",
+      "subscription": "premium",
+      "resume": "UX/UI designer with a passion for user-centered design",
+      "createdAt": "2024-01-04T00:00:00.000Z",
+      "updatedAt": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "id": "user-5",
+      "email": "alex.brown@example.com",
+      "name": "Alex Brown",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=alex",
+      "role": "developer",
+      "subscription": "pro",
+      "resume": "Backend developer specializing in scalable architectures",
+      "createdAt": "2024-01-05T00:00:00.000Z",
+      "updatedAt": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "id": "user-6",
+      "email": "emma.davis@example.com",
+      "name": "Emma Davis",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=emma",
+      "role": "manager",
+      "subscription": "basic",
+      "resume": "Product manager with experience in agile product development",
+      "createdAt": "2024-01-06T00:00:00.000Z",
+      "updatedAt": "2024-01-06T00:00:00.000Z"
+    },
+    {
+      "id": "user-7",
+      "email": "ryan.garcia@example.com",
+      "name": "Ryan Garcia",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ryan",
+      "role": "developer",
+      "subscription": "premium",
+      "resume": "DevOps engineer with expertise in CI/CD pipelines",
+      "createdAt": "2024-01-07T00:00:00.000Z",
+      "updatedAt": "2024-01-07T00:00:00.000Z"
+    },
+    {
+      "id": "user-8",
+      "email": "lisa.martinez@example.com",
+      "name": "Lisa Martinez",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lisa",
+      "role": "designer",
+      "subscription": "pro",
+      "resume": "Graphic designer with experience in branding and marketing materials",
+      "createdAt": "2024-01-08T00:00:00.000Z",
+      "updatedAt": "2024-01-08T00:00:00.000Z"
+    },
+    {
+      "id": "user-admin",
+      "email": "admin@managewize.com",
+      "name": "Admin User",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=admin",
+      "role": "admin",
+      "subscription": "premium",
+      "resume": "Application administrator",
+      "password": "Admin123!",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "user-po",
+      "email": "po@managewize.com",
+      "name": "Product Owner",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=po",
+      "role": "product_owner",
+      "subscription": "pro",
+      "resume": "Product owner",
+      "password": "ProductOwner123!",
+      "createdAt": "2024-01-02T00:00:00.000Z",
+      "updatedAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "user-dev",
+      "email": "dev@managewize.com",
+      "name": "Developer",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=dev",
+      "role": "developer",
+      "subscription": "basic",
+      "resume": "App developer",
+      "password": "Developer123!",
+      "createdAt": "2024-01-03T00:00:00.000Z",
+      "updatedAt": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "id": "user-lucio",
+      "email": "lucio@gmail.com",
+      "name": "Lucio",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lucio",
+      "role": "developer",
+      "subscription": "pro",
+      "resume": "Local developer",
+      "password": "lucio123",
+      "createdAt": "2024-01-09T00:00:00.000Z",
+      "updatedAt": "2024-01-09T00:00:00.000Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "name": "E-commerce Platform",
+      "description": "A comprehensive e-commerce platform with modern features",
+      "ownerId": "user-1",
+      "members": [
+        "user-1",
+        "user-2",
+        "user-3",
+        "user-4"
+      ],
+      "objectives": "Build a scalable e-commerce platform with payment integration",
+      "timeline": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2024-06-30T00:00:00.000Z"
+      },
+      "milestones": [
+        {
+          "id": "milestone-1",
+          "title": "MVP Launch",
+          "description": "Launch minimum viable product",
+          "dueDate": "2024-03-31T00:00:00.000Z",
+          "completed": false
+        },
+        {
+          "id": "milestone-2",
+          "title": "Payment Integration",
+          "description": "Integrate payment processing",
+          "dueDate": "2024-04-30T00:00:00.000Z",
+          "completed": false
+        }
+      ],
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project-2",
+      "name": "Mobile App Redesign",
+      "description": "Complete redesign of the mobile application",
+      "ownerId": "user-2",
+      "members": [
+        "user-2",
+        "user-4",
+        "user-8"
+      ],
+      "objectives": "Improve user experience and modernize the mobile app design",
+      "timeline": {
+        "startDate": "2024-02-01T00:00:00.000Z",
+        "endDate": "2024-05-31T00:00:00.000Z"
+      },
+      "milestones": [
+        {
+          "id": "milestone-3",
+          "title": "UI Design Complete",
+          "description": "Finish all UI mockups and prototypes",
+          "dueDate": "2024-03-15T00:00:00.000Z",
+          "completed": true
+        },
+        {
+          "id": "milestone-4",
+          "title": "Development Complete",
+          "description": "Finish implementation of new design",
+          "dueDate": "2024-05-15T00:00:00.000Z",
+          "completed": false
+        }
+      ],
+      "status": "active",
+      "createdAt": "2024-02-01T00:00:00.000Z",
+      "updatedAt": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "id": "project-3",
+      "name": "Data Analytics Dashboard",
+      "description": "Real-time analytics dashboard for business intelligence",
+      "ownerId": "user-5",
+      "members": [
+        "user-5",
+        "user-6",
+        "user-7"
+      ],
+      "objectives": "Create comprehensive analytics dashboard with real-time data visualization",
+      "timeline": {
+        "startDate": "2024-01-15T00:00:00.000Z",
+        "endDate": "2024-07-15T00:00:00.000Z"
+      },
+      "milestones": [
+        {
+          "id": "milestone-5",
+          "title": "Data Pipeline Setup",
+          "description": "Set up data ingestion and processing pipeline",
+          "dueDate": "2024-02-28T00:00:00.000Z",
+          "completed": true
+        },
+        {
+          "id": "milestone-6",
+          "title": "Dashboard MVP",
+          "description": "Launch minimum viable dashboard",
+          "dueDate": "2024-04-30T00:00:00.000Z",
+          "completed": false
+        }
+      ],
+      "status": "active",
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "updatedAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "project-4",
+      "name": "API Gateway Migration",
+      "description": "Migrate legacy API gateway to microservices architecture",
+      "ownerId": "user-7",
+      "members": [
+        "user-7",
+        "user-5",
+        "user-3"
+      ],
+      "objectives": "Modernize API infrastructure with microservices and improved scalability",
+      "timeline": {
+        "startDate": "2024-03-01T00:00:00.000Z",
+        "endDate": "2024-08-31T00:00:00.000Z"
+      },
+      "milestones": [
+        {
+          "id": "milestone-7",
+          "title": "Architecture Design",
+          "description": "Complete microservices architecture design",
+          "dueDate": "2024-03-31T00:00:00.000Z",
+          "completed": true
+        },
+        {
+          "id": "milestone-8",
+          "title": "Migration Complete",
+          "description": "Complete migration to new architecture",
+          "dueDate": "2024-08-15T00:00:00.000Z",
+          "completed": false
+        }
+      ],
+      "status": "active",
+      "createdAt": "2024-03-01T00:00:00.000Z",
+      "updatedAt": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "id": "project-5",
+      "name": "Customer Support Portal",
+      "description": "Internal customer support portal for ticket management",
+      "ownerId": "user-6",
+      "members": [
+        "user-6",
+        "user-1",
+        "user-2"
+      ],
+      "objectives": "Build efficient customer support portal with automated workflows",
+      "timeline": {
+        "startDate": "2024-02-15T00:00:00.000Z",
+        "endDate": "2024-06-15T00:00:00.000Z"
+      },
+      "milestones": [
+        {
+          "id": "milestone-9",
+          "title": "Requirements Gathering",
+          "description": "Complete requirements analysis",
+          "dueDate": "2024-03-01T00:00:00.000Z",
+          "completed": true
+        },
+        {
+          "id": "milestone-10",
+          "title": "Portal Launch",
+          "description": "Launch customer support portal",
+          "dueDate": "2024-06-01T00:00:00.000Z",
+          "completed": false
+        }
+      ],
+      "status": "active",
+      "createdAt": "2024-02-15T00:00:00.000Z",
+      "updatedAt": "2024-02-15T00:00:00.000Z"
+    },
+    {
+      "id": "a13e",
+      "name": "Automotive E-Commerce Platform Development",
+      "description": "Development of a robust and scalable e-commerce platform for automotive sales, leveraging Angular for the front-end and Spring Boot for the back-end. This platform will enable users to browse, purchase, and manage automotive-related products and services.",
+      "status": "active",
+      "ownerId": "user-po",
+      "members": [
+        "user-po"
+      ],
+      "aiGenerated": true,
+      "aiMetadata": {
+        "objective": "Desarrolla un sistema e-commerce para automoviles",
+        "context": "6 meses de plazo, 50 empleados, angular y spring boot",
+        "constraints": "5000 soles de presupuesto",
+        "generatedAt": "2025-11-03T13:52:40.640Z"
+      },
+      "createdAt": "2025-11-03T13:52:40.640Z",
+      "updatedAt": "2025-11-03T13:52:40.640Z"
+    }
+  ],
+  "backlogs": [
+    {
+      "id": "backlog-1",
+      "projectId": "project-1",
+      "name": "E-commerce Platform Backlog",
+      "description": "Product backlog for e-commerce platform development",
+      "userStories": [
+        "us-1",
+        "us-2",
+        "us-3",
+        "us-4",
+        "us-5"
+      ],
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "backlog-2",
+      "projectId": "project-2",
+      "name": "Mobile App Redesign Backlog",
+      "description": "Product backlog for mobile app redesign",
+      "userStories": [
+        "us-6",
+        "us-7",
+        "us-8",
+        "us-9"
+      ],
+      "createdAt": "2024-02-01T00:00:00.000Z",
+      "updatedAt": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "id": "backlog-3",
+      "projectId": "project-3",
+      "name": "Analytics Dashboard Backlog",
+      "description": "Product backlog for analytics dashboard",
+      "userStories": [
+        "us-10",
+        "us-11",
+        "us-12",
+        "us-13",
+        "us-14"
+      ],
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "updatedAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "backlog-4",
+      "projectId": "project-4",
+      "name": "API Gateway Migration Backlog",
+      "description": "Product backlog for API gateway migration",
+      "userStories": [
+        "us-15",
+        "us-16",
+        "us-17"
+      ],
+      "createdAt": "2024-03-01T00:00:00.000Z",
+      "updatedAt": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "id": "0a75",
+      "projectId": "a13e",
+      "name": "Product Backlog",
+      "description": "Backlog principal del proyecto",
+      "createdAt": "2025-11-03T13:52:40.825Z",
+      "updatedAt": "2025-11-03T13:52:40.826Z"
+    }
+  ],
+  "userStories": [
+    {
+      "id": "us-1",
+      "projectId": "project-1",
+      "backlogId": "backlog-1",
+      "title": "User Registration",
+      "description": "As a new user, I want to register an account so that I can access the platform",
+      "acceptanceCriteria": [
+        "User can enter email and password",
+        "Email validation is performed",
+        "Password strength requirements are enforced",
+        "Confirmation email is sent"
+      ],
+      "priority": "high",
+      "status": "completed",
+      "storyPoints": 5,
+      "assigneeId": "user-2",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "us-2",
+      "projectId": "project-1",
+      "backlogId": "backlog-1",
+      "title": "Product Catalog",
+      "description": "As a customer, I want to browse products so that I can find items to purchase",
+      "acceptanceCriteria": [
+        "Products are displayed in a grid layout",
+        "Search functionality is available",
+        "Category filtering works",
+        "Product details page shows full information"
+      ],
+      "priority": "high",
+      "status": "in-progress",
+      "storyPoints": 8,
+      "assigneeId": "user-3",
+      "createdAt": "2024-01-02T00:00:00.000Z",
+      "updatedAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "us-3",
+      "projectId": "project-1",
+      "backlogId": "backlog-1",
+      "title": "Shopping Cart",
+      "description": "As a customer, I want to add products to a cart so that I can purchase multiple items",
+      "acceptanceCriteria": [
+        "Add to cart functionality works",
+        "Cart persists across sessions",
+        "Quantity can be modified",
+        "Cart total is calculated correctly"
+      ],
+      "priority": "high",
+      "status": "todo",
+      "storyPoints": 6,
+      "assigneeId": "user-3",
+      "createdAt": "2024-01-03T00:00:00.000Z",
+      "updatedAt": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "id": "us-4",
+      "projectId": "project-1",
+      "backlogId": "backlog-1",
+      "title": "Payment Processing",
+      "description": "As a customer, I want to securely pay for my order so that I can complete my purchase",
+      "acceptanceCriteria": [
+        "Multiple payment methods supported",
+        "SSL encryption is used",
+        "Payment confirmation is sent",
+        "Order status is updated"
+      ],
+      "priority": "high",
+      "status": "todo",
+      "storyPoints": 10,
+      "assigneeId": "user-2",
+      "createdAt": "2024-01-04T00:00:00.000Z",
+      "updatedAt": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "id": "us-5",
+      "projectId": "project-1",
+      "backlogId": "backlog-1",
+      "title": "Order History",
+      "description": "As a customer, I want to view my order history so that I can track my purchases",
+      "acceptanceCriteria": [
+        "Order history is displayed",
+        "Order details are accessible",
+        "Order status is shown",
+        "Reorder functionality works"
+      ],
+      "priority": "medium",
+      "status": "todo",
+      "storyPoints": 4,
+      "assigneeId": "user-3",
+      "createdAt": "2024-01-05T00:00:00.000Z",
+      "updatedAt": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "id": "us-6",
+      "projectId": "project-2",
+      "backlogId": "backlog-2",
+      "title": "New UI Design",
+      "description": "As a user, I want a modern UI design so that the app feels fresh and engaging",
+      "acceptanceCriteria": [
+        "New design system is implemented",
+        "All screens follow the new design",
+        "User testing shows improved satisfaction",
+        "Performance is maintained"
+      ],
+      "priority": "high",
+      "status": "completed",
+      "storyPoints": 13,
+      "assigneeId": "user-4",
+      "createdAt": "2024-02-01T00:00:00.000Z",
+      "updatedAt": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "id": "us-7",
+      "projectId": "project-2",
+      "backlogId": "backlog-2",
+      "title": "Dark Mode Support",
+      "description": "As a user, I want dark mode support so that I can use the app comfortably at night",
+      "acceptanceCriteria": [
+        "Dark mode toggle is available",
+        "All screens support dark mode",
+        "System preference is respected",
+        "Theme persists across sessions"
+      ],
+      "priority": "medium",
+      "status": "in-progress",
+      "storyPoints": 8,
+      "assigneeId": "user-8",
+      "createdAt": "2024-02-02T00:00:00.000Z",
+      "updatedAt": "2024-02-02T00:00:00.000Z"
+    },
+    {
+      "id": "us-8",
+      "projectId": "project-2",
+      "backlogId": "backlog-2",
+      "title": "Push Notifications",
+      "description": "As a user, I want to receive push notifications so that I stay updated on important events",
+      "acceptanceCriteria": [
+        "Push notifications are implemented",
+        "User can opt-in/opt-out",
+        "Notification settings are customizable",
+        "Battery usage is optimized"
+      ],
+      "priority": "medium",
+      "status": "todo",
+      "storyPoints": 6,
+      "assigneeId": "user-4",
+      "createdAt": "2024-02-03T00:00:00.000Z",
+      "updatedAt": "2024-02-03T00:00:00.000Z"
+    },
+    {
+      "id": "us-9",
+      "projectId": "project-2",
+      "backlogId": "backlog-2",
+      "title": "Offline Support",
+      "description": "As a user, I want offline support so that I can use the app without internet connection",
+      "acceptanceCriteria": [
+        "Core functionality works offline",
+        "Data syncs when connection returns",
+        "Offline indicator is shown",
+        "Data integrity is maintained"
+      ],
+      "priority": "low",
+      "status": "todo",
+      "storyPoints": 12,
+      "assigneeId": "user-8",
+      "createdAt": "2024-02-04T00:00:00.000Z",
+      "updatedAt": "2024-02-04T00:00:00.000Z"
+    },
+    {
+      "id": "us-10",
+      "projectId": "project-3",
+      "backlogId": "backlog-3",
+      "title": "Real-time Dashboard",
+      "description": "As a business user, I want a real-time dashboard so that I can monitor KPIs instantly",
+      "acceptanceCriteria": [
+        "Dashboard updates in real-time",
+        "Data refresh is configurable",
+        "Performance is optimized",
+        "Historical data is accessible"
+      ],
+      "priority": "high",
+      "status": "in-progress",
+      "storyPoints": 15,
+      "assigneeId": "user-5",
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "updatedAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "us-11",
+      "projectId": "project-3",
+      "backlogId": "backlog-3",
+      "title": "Custom Reports",
+      "description": "As a business user, I want to create custom reports so that I can analyze specific metrics",
+      "acceptanceCriteria": [
+        "Report builder is available",
+        "Multiple chart types supported",
+        "Reports can be saved and shared",
+        "Data export functionality works"
+      ],
+      "priority": "high",
+      "status": "todo",
+      "storyPoints": 10,
+      "assigneeId": "user-6",
+      "createdAt": "2024-01-16T00:00:00.000Z",
+      "updatedAt": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "id": "us-12",
+      "projectId": "project-3",
+      "backlogId": "backlog-3",
+      "title": "Data Visualization",
+      "description": "As a business user, I want rich data visualizations so that I can understand trends easily",
+      "acceptanceCriteria": [
+        "Multiple chart types available",
+        "Interactive charts work",
+        "Data drill-down is supported",
+        "Charts are responsive"
+      ],
+      "priority": "medium",
+      "status": "todo",
+      "storyPoints": 8,
+      "assigneeId": "user-7",
+      "createdAt": "2024-01-17T00:00:00.000Z",
+      "updatedAt": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "id": "us-13",
+      "projectId": "project-3",
+      "backlogId": "backlog-3",
+      "title": "Alert System",
+      "description": "As a business user, I want an alert system so that I can be notified of important changes",
+      "acceptanceCriteria": [
+        "Threshold-based alerts work",
+        "Multiple notification channels",
+        "Alert history is maintained",
+        "False positive reduction"
+      ],
+      "priority": "medium",
+      "status": "todo",
+      "storyPoints": 6,
+      "assigneeId": "user-5",
+      "createdAt": "2024-01-18T00:00:00.000Z",
+      "updatedAt": "2024-01-18T00:00:00.000Z"
+    },
+    {
+      "id": "us-14",
+      "projectId": "project-3",
+      "backlogId": "backlog-3",
+      "title": "User Access Control",
+      "description": "As an admin, I want user access control so that I can manage permissions securely",
+      "acceptanceCriteria": [
+        "Role-based access control works",
+        "User permissions are configurable",
+        "Audit logs are maintained",
+        "Security best practices followed"
+      ],
+      "priority": "high",
+      "status": "completed",
+      "storyPoints": 12,
+      "assigneeId": "user-6",
+      "createdAt": "2024-01-19T00:00:00.000Z",
+      "updatedAt": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "id": "us-15",
+      "projectId": "project-4",
+      "backlogId": "backlog-4",
+      "title": "Microservices Architecture",
+      "description": "As a developer, I want microservices architecture so that the system is more scalable",
+      "acceptanceCriteria": [
+        "Services are properly decoupled",
+        "API gateway is implemented",
+        "Service discovery works",
+        "Monitoring is in place"
+      ],
+      "priority": "high",
+      "status": "in-progress",
+      "storyPoints": 20,
+      "assigneeId": "user-7",
+      "createdAt": "2024-03-01T00:00:00.000Z",
+      "updatedAt": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "id": "us-16",
+      "projectId": "project-4",
+      "backlogId": "backlog-4",
+      "title": "API Documentation",
+      "description": "As a developer, I want comprehensive API documentation so that integration is easy",
+      "acceptanceCriteria": [
+        "OpenAPI specification is complete",
+        "Interactive documentation works",
+        "Examples are provided",
+        "Documentation stays updated"
+      ],
+      "priority": "medium",
+      "status": "todo",
+      "storyPoints": 8,
+      "assigneeId": "user-5",
+      "createdAt": "2024-03-02T00:00:00.000Z",
+      "updatedAt": "2024-03-02T00:00:00.000Z"
+    },
+    {
+      "id": "us-17",
+      "projectId": "project-4",
+      "backlogId": "backlog-4",
+      "title": "Load Balancing",
+      "description": "As a system admin, I want load balancing so that traffic is distributed efficiently",
+      "acceptanceCriteria": [
+        "Load balancer is configured",
+        "Health checks work",
+        "Auto-scaling is implemented",
+        "Performance monitoring is in place"
+      ],
+      "priority": "high",
+      "status": "todo",
+      "storyPoints": 10,
+      "assigneeId": "user-3",
+      "createdAt": "2024-03-03T00:00:00.000Z",
+      "updatedAt": "2024-03-03T00:00:00.000Z"
+    },
+    {
+      "id": "cb2f",
+      "title": "As a customer, I want to be able to browse available vehicles with detailed specifications, so that I can make an informed purchase decision.",
+      "description": "Implement a vehicle browsing feature with filters for make, model, year, price, mileage, and features. Display detailed specifications, high-quality images, and user reviews for each vehicle.",
+      "acceptanceCriteria": [
+        "Users can filter vehicles based on specified criteria.",
+        "Vehicle details page displays complete and accurate information.",
+        "Images are high-resolution and load quickly."
+      ],
+      "priority": "high",
+      "storyPoints": 8,
+      "status": "pending",
+      "backlogId": "0a75",
+      "projectId": "a13e",
+      "createdBy": "user-po",
+      "createdAt": "2025-11-03T13:52:40.907Z",
+      "updatedAt": "2025-11-03T13:52:40.907Z"
+    },
+    {
+      "id": "5b42",
+      "title": "As a customer, I want to be able to create an account and manage my profile, so that I can save my preferences and track my orders.",
+      "description": "Develop a user registration and profile management system. Allow users to save their vehicle preferences, payment methods, and shipping addresses. Enable order tracking and history.",
+      "acceptanceCriteria": [
+        "Users can create and manage their profiles.",
+        "Personal information is securely stored.",
+        "Order tracking provides real-time updates."
+      ],
+      "priority": "high",
+      "storyPoints": 5,
+      "status": "pending",
+      "backlogId": "0a75",
+      "projectId": "a13e",
+      "createdBy": "user-po",
+      "createdAt": "2025-11-03T13:52:40.957Z",
+      "updatedAt": "2025-11-03T13:52:40.957Z"
+    },
+    {
+      "id": "ffe5",
+      "title": "As a seller, I want to be able to list vehicles for sale on the platform, so that I can reach a wider audience of potential buyers.",
+      "description": "Implement a vehicle listing feature for sellers. Allow sellers to upload vehicle details, images, and pricing information. Provide tools for managing their listings.",
+      "acceptanceCriteria": [
+        "Sellers can easily list vehicles with complete information.",
+        "Listings are displayed accurately and attractively.",
+        "Sellers can manage their listings effectively."
+      ],
+      "priority": "medium",
+      "storyPoints": 13,
+      "status": "pending",
+      "backlogId": "0a75",
+      "projectId": "a13e",
+      "createdBy": "user-po",
+      "createdAt": "2025-11-03T13:52:41.107Z",
+      "updatedAt": "2025-11-03T13:52:41.107Z"
+    },
+    {
+      "id": "3e36",
+      "title": "As a customer, I want to be able to securely purchase vehicles and accessories online, so that I can complete transactions conveniently.",
+      "description": "Integrate a secure payment gateway. Implement a shopping cart and checkout process. Support multiple payment methods.",
+      "acceptanceCriteria": [
+        "Payment gateway integration is secure and reliable.",
+        "Checkout process is user-friendly and efficient.",
+        "Multiple payment methods are supported."
+      ],
+      "priority": "medium",
+      "storyPoints": 8,
+      "status": "pending",
+      "backlogId": "0a75",
+      "projectId": "a13e",
+      "createdBy": "user-po",
+      "createdAt": "2025-11-03T13:52:41.262Z",
+      "updatedAt": "2025-11-03T13:52:41.262Z"
+    },
+    {
+      "id": "2bd0",
+      "title": "As an administrator, I want to be able to manage user accounts and vehicle listings, so that I can maintain the integrity of the platform.",
+      "description": "Develop an administrative dashboard. Provide tools for managing user accounts, vehicle listings, and platform settings.",
+      "acceptanceCriteria": [
+        "Administrative dashboard is accessible and easy to use.",
+        "Administrators can manage user accounts and vehicle listings.",
+        "Platform settings can be configured as needed."
+      ],
+      "priority": "medium",
+      "storyPoints": 5,
+      "status": "pending",
+      "backlogId": "0a75",
+      "projectId": "a13e",
+      "createdBy": "user-po",
+      "createdAt": "2025-11-03T13:52:41.328Z",
+      "updatedAt": "2025-11-03T13:52:41.328Z"
+    },
+    {
+      "id": "1d2d",
+      "title": "As a customer, I want to be able to compare different vehicle models side-by-side, so that I can easily identify the best option for my needs.",
+      "description": "Implement a vehicle comparison feature. Allow users to select multiple vehicles and compare their specifications side-by-side.",
+      "acceptanceCriteria": [
+        "Users can select and compare multiple vehicles.",
+        "Comparison table displays key specifications clearly.",
+        "User interface is intuitive and easy to navigate."
+      ],
+      "priority": "medium",
+      "storyPoints": 3,
+      "status": "pending",
+      "backlogId": "0a75",
+      "projectId": "a13e",
+      "createdBy": "user-po",
+      "createdAt": "2025-11-03T13:52:41.378Z",
+      "updatedAt": "2025-11-03T13:52:41.378Z"
+    },
+    {
+      "id": "aee3",
+      "title": "As a customer, I want to be able to save vehicles to a wishlist, so that I can easily track my favorite vehicles and consider them later.",
+      "description": "Implement a wishlist feature. Allow users to save vehicles to a personal wishlist and access it later.",
+      "acceptanceCriteria": [
+        "Users can add and remove vehicles from their wishlist.",
+        "Wishlist is persistent across sessions.",
+        "Wishlist is easily accessible from the user profile."
+      ],
+      "priority": "low",
+      "storyPoints": 3,
+      "status": "pending",
+      "backlogId": "0a75",
+      "projectId": "a13e",
+      "createdBy": "user-po",
+      "createdAt": "2025-11-03T13:52:41.423Z",
+      "updatedAt": "2025-11-03T13:52:41.423Z"
+    },
+    {
+      "id": "30f4",
+      "title": "As a user, I want to be able to contact customer support easily, so I can ask questions or request assistance when needed.",
+      "description": "Implement a contact form and integrate with a customer support system. Provide multiple channels for support, such as email and phone.",
+      "acceptanceCriteria": [
+        "Contact form is functional and easy to use.",
+        "Customer support requests are routed to the appropriate team.",
+        "Response times are within acceptable limits."
+      ],
+      "priority": "low",
+      "storyPoints": 2,
+      "status": "pending",
+      "backlogId": "0a75",
+      "projectId": "a13e",
+      "createdBy": "user-po",
+      "createdAt": "2025-11-03T13:52:41.575Z",
+      "updatedAt": "2025-11-03T13:52:41.575Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "projectId": "project-1",
+      "userStoryId": "us-1",
+      "title": "Create registration form",
+      "description": "Design and implement user registration form with validation",
+      "status": "completed",
+      "priority": "high",
+      "assigneeId": "user-2",
+      "estimatedHours": 8,
+      "actualHours": 6,
+      "dueDate": "2024-01-10T00:00:00.000Z",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-08T00:00:00.000Z"
+    },
+    {
+      "id": "task-2",
+      "projectId": "project-1",
+      "userStoryId": "us-1",
+      "title": "Implement email validation",
+      "description": "Add client and server-side email validation",
+      "status": "completed",
+      "priority": "high",
+      "assigneeId": "user-2",
+      "estimatedHours": 4,
+      "actualHours": 3,
+      "dueDate": "2024-01-12T00:00:00.000Z",
+      "createdAt": "2024-01-02T00:00:00.000Z",
+      "updatedAt": "2024-01-10T00:00:00.000Z"
+    },
+    {
+      "id": "task-3",
+      "projectId": "project-1",
+      "userStoryId": "us-1",
+      "title": "Setup email service",
+      "description": "Configure email service for confirmation emails",
+      "status": "completed",
+      "priority": "medium",
+      "assigneeId": "user-2",
+      "estimatedHours": 6,
+      "actualHours": 8,
+      "dueDate": "2024-01-15T00:00:00.000Z",
+      "createdAt": "2024-01-03T00:00:00.000Z",
+      "updatedAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "task-4",
+      "projectId": "project-1",
+      "userStoryId": "us-2",
+      "title": "Design product grid layout",
+      "description": "Create responsive grid layout for product catalog",
+      "status": "in-progress",
+      "priority": "high",
+      "assigneeId": "user-4",
+      "estimatedHours": 12,
+      "actualHours": 10,
+      "dueDate": "2024-01-20T00:00:00.000Z",
+      "createdAt": "2024-01-05T00:00:00.000Z",
+      "updatedAt": "2024-01-18T00:00:00.000Z"
+    },
+    {
+      "id": "task-5",
+      "projectId": "project-1",
+      "userStoryId": "us-2",
+      "title": "Implement search functionality",
+      "description": "Add search and filtering capabilities to product catalog",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-3",
+      "estimatedHours": 16,
+      "actualHours": 0,
+      "dueDate": "2024-01-25T00:00:00.000Z",
+      "createdAt": "2024-01-06T00:00:00.000Z",
+      "updatedAt": "2024-01-06T00:00:00.000Z"
+    },
+    {
+      "id": "task-6",
+      "projectId": "project-1",
+      "userStoryId": "us-2",
+      "title": "Create product detail page",
+      "description": "Design and implement detailed product information page",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-4",
+      "estimatedHours": 10,
+      "actualHours": 0,
+      "dueDate": "2024-01-30T00:00:00.000Z",
+      "createdAt": "2024-01-07T00:00:00.000Z",
+      "updatedAt": "2024-01-07T00:00:00.000Z"
+    },
+    {
+      "id": "task-7",
+      "projectId": "project-1",
+      "userStoryId": "us-3",
+      "title": "Implement add to cart",
+      "description": "Add functionality to add products to shopping cart",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-3",
+      "estimatedHours": 8,
+      "actualHours": 0,
+      "dueDate": "2024-02-05T00:00:00.000Z",
+      "createdAt": "2024-01-08T00:00:00.000Z",
+      "updatedAt": "2024-01-08T00:00:00.000Z"
+    },
+    {
+      "id": "task-8",
+      "projectId": "project-1",
+      "userStoryId": "us-3",
+      "title": "Create cart persistence",
+      "description": "Implement cart data persistence across sessions",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "user-3",
+      "estimatedHours": 6,
+      "actualHours": 0,
+      "dueDate": "2024-02-10T00:00:00.000Z",
+      "createdAt": "2024-01-09T00:00:00.000Z",
+      "updatedAt": "2024-01-09T00:00:00.000Z"
+    },
+    {
+      "id": "task-9",
+      "projectId": "project-1",
+      "userStoryId": "us-4",
+      "title": "Integrate payment gateway",
+      "description": "Set up payment processing with secure gateway",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-2",
+      "estimatedHours": 20,
+      "actualHours": 0,
+      "dueDate": "2024-02-15T00:00:00.000Z",
+      "createdAt": "2024-01-10T00:00:00.000Z",
+      "updatedAt": "2024-01-10T00:00:00.000Z"
+    },
+    {
+      "id": "task-10",
+      "projectId": "project-1",
+      "userStoryId": "us-4",
+      "title": "Implement SSL encryption",
+      "description": "Configure SSL certificates and secure connections",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-2",
+      "estimatedHours": 4,
+      "actualHours": 0,
+      "dueDate": "2024-02-20T00:00:00.000Z",
+      "createdAt": "2024-01-11T00:00:00.000Z",
+      "updatedAt": "2024-01-11T00:00:00.000Z"
+    },
+    {
+      "id": "task-11",
+      "projectId": "project-2",
+      "userStoryId": "us-6",
+      "title": "Create design system",
+      "description": "Establish comprehensive design system with components and guidelines",
+      "status": "completed",
+      "priority": "high",
+      "assigneeId": "user-4",
+      "estimatedHours": 24,
+      "actualHours": 28,
+      "dueDate": "2024-02-15T00:00:00.000Z",
+      "createdAt": "2024-02-01T00:00:00.000Z",
+      "updatedAt": "2024-02-14T00:00:00.000Z"
+    },
+    {
+      "id": "task-12",
+      "projectId": "project-2",
+      "userStoryId": "us-6",
+      "title": "Update all screens",
+      "description": "Apply new design system to all application screens",
+      "status": "completed",
+      "priority": "high",
+      "assigneeId": "user-8",
+      "estimatedHours": 32,
+      "actualHours": 35,
+      "dueDate": "2024-03-01T00:00:00.000Z",
+      "createdAt": "2024-02-02T00:00:00.000Z",
+      "updatedAt": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "id": "task-13",
+      "projectId": "project-2",
+      "userStoryId": "us-7",
+      "title": "Implement theme provider",
+      "description": "Create theme provider for dark/light mode switching",
+      "status": "in-progress",
+      "priority": "medium",
+      "assigneeId": "user-8",
+      "estimatedHours": 8,
+      "actualHours": 6,
+      "dueDate": "2024-02-20T00:00:00.000Z",
+      "createdAt": "2024-02-03T00:00:00.000Z",
+      "updatedAt": "2024-02-15T00:00:00.000Z"
+    },
+    {
+      "id": "task-14",
+      "projectId": "project-2",
+      "userStoryId": "us-7",
+      "title": "Add dark mode styles",
+      "description": "Implement dark mode color schemes and styling",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "user-8",
+      "estimatedHours": 12,
+      "actualHours": 0,
+      "dueDate": "2024-02-25T00:00:00.000Z",
+      "createdAt": "2024-02-04T00:00:00.000Z",
+      "updatedAt": "2024-02-04T00:00:00.000Z"
+    },
+    {
+      "id": "task-15",
+      "projectId": "project-2",
+      "userStoryId": "us-8",
+      "title": "Setup push notification service",
+      "description": "Configure push notification service integration",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "user-4",
+      "estimatedHours": 10,
+      "actualHours": 0,
+      "dueDate": "2024-03-05T00:00:00.000Z",
+      "createdAt": "2024-02-05T00:00:00.000Z",
+      "updatedAt": "2024-02-05T00:00:00.000Z"
+    },
+    {
+      "id": "task-16",
+      "projectId": "project-2",
+      "userStoryId": "us-8",
+      "title": "Create notification settings",
+      "description": "Implement user notification preferences and settings",
+      "status": "todo",
+      "priority": "low",
+      "assigneeId": "user-4",
+      "estimatedHours": 6,
+      "actualHours": 0,
+      "dueDate": "2024-03-10T00:00:00.000Z",
+      "createdAt": "2024-02-06T00:00:00.000Z",
+      "updatedAt": "2024-02-06T00:00:00.000Z"
+    },
+    {
+      "id": "task-17",
+      "projectId": "project-3",
+      "userStoryId": "us-10",
+      "title": "Setup real-time data pipeline",
+      "description": "Implement real-time data ingestion and processing",
+      "status": "in-progress",
+      "priority": "high",
+      "assigneeId": "user-5",
+      "estimatedHours": 20,
+      "actualHours": 18,
+      "dueDate": "2024-02-10T00:00:00.000Z",
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "updatedAt": "2024-02-08T00:00:00.000Z"
+    },
+    {
+      "id": "task-18",
+      "projectId": "project-3",
+      "userStoryId": "us-10",
+      "title": "Create dashboard components",
+      "description": "Build reusable dashboard components for metrics display",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-7",
+      "estimatedHours": 16,
+      "actualHours": 0,
+      "dueDate": "2024-02-20T00:00:00.000Z",
+      "createdAt": "2024-01-16T00:00:00.000Z",
+      "updatedAt": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "id": "task-19",
+      "projectId": "project-3",
+      "userStoryId": "us-11",
+      "title": "Build report builder interface",
+      "description": "Create drag-and-drop report builder interface",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-6",
+      "estimatedHours": 24,
+      "actualHours": 0,
+      "dueDate": "2024-02-28T00:00:00.000Z",
+      "createdAt": "2024-01-17T00:00:00.000Z",
+      "updatedAt": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "id": "task-20",
+      "projectId": "project-3",
+      "userStoryId": "us-11",
+      "title": "Implement data export",
+      "description": "Add functionality to export reports in multiple formats",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "user-6",
+      "estimatedHours": 8,
+      "actualHours": 0,
+      "dueDate": "2024-03-05T00:00:00.000Z",
+      "createdAt": "2024-01-18T00:00:00.000Z",
+      "updatedAt": "2024-01-18T00:00:00.000Z"
+    },
+    {
+      "id": "task-21",
+      "projectId": "project-3",
+      "userStoryId": "us-12",
+      "title": "Integrate charting library",
+      "description": "Set up and configure charting library for data visualization",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "user-7",
+      "estimatedHours": 12,
+      "actualHours": 0,
+      "dueDate": "2024-03-10T00:00:00.000Z",
+      "createdAt": "2024-01-19T00:00:00.000Z",
+      "updatedAt": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "id": "task-22",
+      "projectId": "project-3",
+      "userStoryId": "us-12",
+      "title": "Create interactive charts",
+      "description": "Implement interactive chart components with drill-down capabilities",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "user-7",
+      "estimatedHours": 16,
+      "actualHours": 0,
+      "dueDate": "2024-03-20T00:00:00.000Z",
+      "createdAt": "2024-01-20T00:00:00.000Z",
+      "updatedAt": "2024-01-20T00:00:00.000Z"
+    },
+    {
+      "id": "task-23",
+      "projectId": "project-3",
+      "userStoryId": "us-13",
+      "title": "Setup alert engine",
+      "description": "Create alert engine for threshold-based notifications",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "user-5",
+      "estimatedHours": 14,
+      "actualHours": 0,
+      "dueDate": "2024-03-25T00:00:00.000Z",
+      "createdAt": "2024-01-21T00:00:00.000Z",
+      "updatedAt": "2024-01-21T00:00:00.000Z"
+    },
+    {
+      "id": "task-24",
+      "projectId": "project-3",
+      "userStoryId": "us-13",
+      "title": "Implement notification channels",
+      "description": "Add support for email, SMS, and webhook notifications",
+      "status": "todo",
+      "priority": "low",
+      "assigneeId": "user-5",
+      "estimatedHours": 10,
+      "actualHours": 0,
+      "dueDate": "2024-04-01T00:00:00.000Z",
+      "createdAt": "2024-01-22T00:00:00.000Z",
+      "updatedAt": "2024-01-22T00:00:00.000Z"
+    },
+    {
+      "id": "task-25",
+      "projectId": "project-3",
+      "userStoryId": "us-14",
+      "title": "Implement role-based access",
+      "description": "Create role-based access control system",
+      "status": "completed",
+      "priority": "high",
+      "assigneeId": "user-6",
+      "estimatedHours": 18,
+      "actualHours": 22,
+      "dueDate": "2024-02-05T00:00:00.000Z",
+      "createdAt": "2024-01-23T00:00:00.000Z",
+      "updatedAt": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "id": "task-26",
+      "projectId": "project-3",
+      "userStoryId": "us-14",
+      "title": "Create audit logging",
+      "description": "Implement comprehensive audit logging for security",
+      "status": "completed",
+      "priority": "high",
+      "assigneeId": "user-6",
+      "estimatedHours": 12,
+      "actualHours": 15,
+      "dueDate": "2024-02-10T00:00:00.000Z",
+      "createdAt": "2024-01-24T00:00:00.000Z",
+      "updatedAt": "2024-02-05T00:00:00.000Z"
+    },
+    {
+      "id": "task-27",
+      "projectId": "project-4",
+      "userStoryId": "us-15",
+      "title": "Design microservices architecture",
+      "description": "Create detailed architecture diagram and service boundaries",
+      "status": "completed",
+      "priority": "high",
+      "assigneeId": "user-7",
+      "estimatedHours": 16,
+      "actualHours": 20,
+      "dueDate": "2024-03-15T00:00:00.000Z",
+      "createdAt": "2024-03-01T00:00:00.000Z",
+      "updatedAt": "2024-03-14T00:00:00.000Z"
+    },
+    {
+      "id": "task-28",
+      "projectId": "project-4",
+      "userStoryId": "us-15",
+      "title": "Implement API gateway",
+      "description": "Set up API gateway with routing and authentication",
+      "status": "in-progress",
+      "priority": "high",
+      "assigneeId": "user-5",
+      "estimatedHours": 24,
+      "actualHours": 16,
+      "dueDate": "2024-04-01T00:00:00.000Z",
+      "createdAt": "2024-03-02T00:00:00.000Z",
+      "updatedAt": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "id": "task-29",
+      "projectId": "project-4",
+      "userStoryId": "us-15",
+      "title": "Setup service discovery",
+      "description": "Implement service discovery and registration",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-3",
+      "estimatedHours": 12,
+      "actualHours": 0,
+      "dueDate": "2024-04-10T00:00:00.000Z",
+      "createdAt": "2024-03-03T00:00:00.000Z",
+      "updatedAt": "2024-03-03T00:00:00.000Z"
+    },
+    {
+      "id": "task-30",
+      "projectId": "project-4",
+      "userStoryId": "us-16",
+      "title": "Create OpenAPI specifications",
+      "description": "Write comprehensive OpenAPI specifications for all services",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "user-5",
+      "estimatedHours": 20,
+      "actualHours": 0,
+      "dueDate": "2024-04-15T00:00:00.000Z",
+      "createdAt": "2024-03-04T00:00:00.000Z",
+      "updatedAt": "2024-03-04T00:00:00.000Z"
+    },
+    {
+      "id": "task-31",
+      "projectId": "project-4",
+      "userStoryId": "us-16",
+      "title": "Setup Swagger documentation",
+      "description": "Configure interactive API documentation with Swagger",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "user-5",
+      "estimatedHours": 8,
+      "actualHours": 0,
+      "dueDate": "2024-04-20T00:00:00.000Z",
+      "createdAt": "2024-03-05T00:00:00.000Z",
+      "updatedAt": "2024-03-05T00:00:00.000Z"
+    },
+    {
+      "id": "task-32",
+      "projectId": "project-4",
+      "userStoryId": "us-17",
+      "title": "Configure load balancer",
+      "description": "Set up load balancer with health checks and auto-scaling",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-3",
+      "estimatedHours": 16,
+      "actualHours": 0,
+      "dueDate": "2024-04-25T00:00:00.000Z",
+      "createdAt": "2024-03-06T00:00:00.000Z",
+      "updatedAt": "2024-03-06T00:00:00.000Z"
+    },
+    {
+      "id": "task-33",
+      "projectId": "project-4",
+      "userStoryId": "us-17",
+      "title": "Implement monitoring",
+      "description": "Set up comprehensive monitoring and alerting system",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": "user-7",
+      "estimatedHours": 14,
+      "actualHours": 0,
+      "dueDate": "2024-05-01T00:00:00.000Z",
+      "createdAt": "2024-03-07T00:00:00.000Z",
+      "updatedAt": "2024-03-07T00:00:00.000Z"
+    }
+  ],
+  "sprints": [],
+  "chatHistory": [],
+  "invitations": [
+          "status": "completed"
+        },
+        {
+          "id": "action-2",
+          "description": "Create estimation guide for the team",
+          "assignee": "user-2",
+          "dueDate": "2024-11-20T00:00:00.000Z",
+          "status": "in_progress"
+        }
+      ],
+      "teamMood": "great",
+      "createdAt": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "id": "retro-2",
+      "sprintId": "sprint-2",
+      "sprintName": "Sprint 2 - Feature Enhancement",
+      "projectId": "project-1",
+      "facilitator": "user-2",
+      "date": "2024-11-05T00:00:00.000Z",
+      "whatWentWell": [
+        "Reduced bugs in production",
+        "Improved testing coverage"
+      ],
+      "whatToImprove": [
+        "Documentation needs improvement",
+        "Better communication with stakeholders"
+      ],
+      "actionItems": [
+        {
+          "id": "action-3",
+          "description": "Create API documentation template",
+          "assignee": "user-3",
+          "dueDate": "2024-11-15T00:00:00.000Z",
+          "status": "pending"
+        }
+      ],
+      "teamMood": "good",
+      "createdAt": "2024-11-05T00:00:00.000Z"
+    }
+  ],
+  "okrs": [
+    {
+      "id": "okr-1",
+      "projectId": "project-1",
+      "objective": "Launch MVP of e-commerce platform",
+      "description": "Successfully launch minimum viable product with core e-commerce functionality",
+      "keyResults": [
+        {
+          "id": "kr-1",
+          "description": "Complete user registration and authentication",
+          "target": 100,
+          "current": 100,
+          "unit": "percent",
+          "dueDate": "2024-01-15T00:00:00.000Z"
+        },
+        {
+          "id": "kr-2",
+          "description": "Implement product catalog with search",
+          "target": 100,
+          "current": 75,
+          "unit": "percent",
+          "dueDate": "2024-01-25T00:00:00.000Z"
+        },
+        {
+          "id": "kr-3",
+          "description": "Set up payment processing",
+          "target": 100,
+          "current": 0,
+          "unit": "percent",
+          "dueDate": "2024-02-15T00:00:00.000Z"
+        }
+      ],
+      "timeframe": "quarterly",
+      "startDate": "2024-01-01T00:00:00.000Z",
+      "endDate": "2024-03-31T00:00:00.000Z",
+      "ownerId": "user-1",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "okr-2",
+      "projectId": "project-2",
+      "objective": "Complete mobile app redesign",
+      "description": "Deliver modern, user-friendly mobile application with improved UX",
+      "keyResults": [
+        {
+          "id": "kr-4",
+          "description": "Complete UI design system",
+          "target": 100,
+          "current": 100,
+          "unit": "percent",
+          "dueDate": "2024-02-15T00:00:00.000Z"
+        },
+        {
+          "id": "kr-5",
+          "description": "Implement dark mode",
+          "target": 100,
+          "current": 50,
+          "unit": "percent",
+          "dueDate": "2024-02-25T00:00:00.000Z"
+        },
+        {
+          "id": "kr-6",
+          "description": "User satisfaction score improvement",
+          "target": 25,
+          "current": 0,
+          "unit": "percentage points",
+          "dueDate": "2024-03-01T00:00:00.000Z"
+        }
+      ],
+      "timeframe": "quarterly",
+      "startDate": "2024-01-01T00:00:00.000Z",
+      "endDate": "2024-03-31T00:00:00.000Z",
+      "ownerId": "user-2",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "okr-3",
+      "projectId": "project-3",
+      "objective": "Build comprehensive analytics dashboard",
+      "description": "Create powerful analytics platform for business intelligence",
+      "keyResults": [
+        {
+          "id": "kr-7",
+          "description": "Implement real-time data pipeline",
+          "target": 100,
+          "current": 90,
+          "unit": "percent",
+          "dueDate": "2024-02-10T00:00:00.000Z"
+        },
+        {
+          "id": "kr-8",
+          "description": "Launch dashboard MVP",
+          "target": 100,
+          "current": 0,
+          "unit": "percent",
+          "dueDate": "2024-03-01T00:00:00.000Z"
+        },
+        {
+          "id": "kr-9",
+          "description": "Achieve 95% uptime",
+          "target": 95,
+          "current": 0,
+          "unit": "percent",
+          "dueDate": "2024-03-31T00:00:00.000Z"
+        }
+      ],
+      "timeframe": "quarterly",
+      "startDate": "2024-01-01T00:00:00.000Z",
+      "endDate": "2024-03-31T00:00:00.000Z",
+      "ownerId": "user-5",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "1189",
+      "projectId": "a13e",
+      "objective": "Automotive E-Commerce Platform Development",
+      "description": "Development of a robust and scalable e-commerce platform for automotive sales, leveraging Angular for the front-end and Spring Boot for the back-end. This platform will enable users to browse, purchase, and manage automotive-related products and services.",
+      "keyResults": [
+        {
+          "description": "Number of registered users",
+          "target": 100,
+          "current": 0,
+          "unit": "percentage",
+          "order": 0
+        },
+        {
+          "description": "Number of successful transactions",
+          "target": 100,
+          "current": 0,
+          "unit": "percentage",
+          "order": 1
+        },
+        {
+          "description": "Platform uptime",
+          "target": 100,
+          "current": 0,
+          "unit": "percentage",
+          "order": 2
+        }
+      ],
+      "startDate": "2025-11-03T13:52:41.625Z",
+      "endDate": "2026-02-01T13:52:41.625Z",
+      "status": "active",
+      "createdBy": "user-po",
+      "createdAt": "2025-11-03T13:52:41.625Z",
+      "updatedAt": "2025-11-03T13:52:41.625Z"
+    }
+  ],
+  "projectHistory": [
+    {
+      "id": "ph-1",
+      "projectId": "project-1",
+      "userId": "user-1",
+      "action": "project_created",
+      "description": "Project 'E-commerce Platform' was created",
+      "timestamp": "2024-01-01T00:00:00.000Z",
+      "metadata": {
+        "projectName": "E-commerce Platform",
+        "objectives": "Build a scalable e-commerce platform with payment integration"
+      }
+    },
+    {
+      "id": "ph-2",
+      "projectId": "project-1",
+      "userId": "user-2",
+      "action": "user_story_created",
+      "description": "User story 'User Registration' was created",
+      "timestamp": "2024-01-01T00:00:00.000Z",
+      "metadata": {
+        "userStoryId": "us-1",
+        "title": "User Registration"
+      }
+    },
+    {
+      "id": "ph-3",
+      "projectId": "project-1",
+      "userId": "user-2",
+      "action": "task_completed",
+      "description": "Task 'Create registration form' was completed",
+      "timestamp": "2024-01-08T00:00:00.000Z",
+      "metadata": {
+        "taskId": "task-1",
+        "title": "Create registration form",
+        "actualHours": 6
+      }
+    },
+    {
+      "id": "ph-4",
+      "projectId": "project-2",
+      "userId": "user-2",
+      "action": "project_created",
+      "description": "Project 'Mobile App Redesign' was created",
+      "timestamp": "2024-02-01T00:00:00.000Z",
+      "metadata": {
+        "projectName": "Mobile App Redesign",
+        "objectives": "Improve user experience and modernize the mobile app design"
+      }
+    },
+    {
+      "id": "ph-5",
+      "projectId": "project-2",
+      "userId": "user-4",
+      "action": "milestone_completed",
+      "description": "Milestone 'UI Design Complete' was completed",
+      "timestamp": "2024-02-15T00:00:00.000Z",
+      "metadata": {
+        "milestoneId": "milestone-3",
+        "title": "UI Design Complete"
+      }
+    },
+    {
+      "id": "ph-6",
+      "projectId": "project-3",
+      "userId": "user-5",
+      "action": "project_created",
+      "description": "Project 'Data Analytics Dashboard' was created",
+      "timestamp": "2024-01-15T00:00:00.000Z",
+      "metadata": {
+        "projectName": "Data Analytics Dashboard",
+        "objectives": "Create comprehensive analytics dashboard with real-time data visualization"
+      }
+    },
+    {
+      "id": "ph-7",
+      "projectId": "project-3",
+      "userId": "user-6",
+      "action": "user_story_completed",
+      "description": "User story 'User Access Control' was completed",
+      "timestamp": "2024-02-01T00:00:00.000Z",
+      "metadata": {
+        "userStoryId": "us-14",
+        "title": "User Access Control"
+      }
+    },
+    {
+      "id": "ph-8",
+      "projectId": "project-4",
+      "userId": "user-7",
+      "action": "project_created",
+      "description": "Project 'API Gateway Migration' was created",
+      "timestamp": "2024-03-01T00:00:00.000Z",
+      "metadata": {
+        "projectName": "API Gateway Migration",
+        "objectives": "Modernize API infrastructure with microservices and improved scalability"
+      }
+    },
+    {
+      "id": "ph-9",
+      "projectId": "project-4",
+      "userId": "user-7",
+      "action": "milestone_completed",
+      "description": "Milestone 'Architecture Design' was completed",
+      "timestamp": "2024-03-15T00:00:00.000Z",
+      "metadata": {
+        "milestoneId": "milestone-7",
+        "title": "Architecture Design"
+      }
+    },
+    {
+      "id": "ph-10",
+      "projectId": "project-5",
+      "userId": "user-6",
+      "action": "project_created",
+      "description": "Project 'Customer Support Portal' was created",
+      "timestamp": "2024-02-15T00:00:00.000Z",
+      "metadata": {
+        "projectName": "Customer Support Portal",
+        "objectives": "Build efficient customer support portal with automated workflows"
+      }
+    }
+  ],
+  "projectPermissions": [
+    {
+      "id": "perm-1",
+      "projectId": "project-1",
+      "userId": "user-1",
+      "role": "owner",
+      "permissions": [
+        "read",
+        "write",
+        "delete",
+        "manage_members",
+        "manage_settings"
+      ],
+      "grantedAt": "2024-01-01T00:00:00.000Z",
+      "grantedBy": "user-1"
+    },
+    {
+      "id": "perm-2",
+      "projectId": "project-1",
+      "userId": "user-2",
+      "role": "admin",
+      "permissions": [
+        "read",
+        "write",
+        "manage_members"
+      ],
+      "grantedAt": "2024-01-01T00:00:00.000Z",
+      "grantedBy": "user-1"
+    },
+    {
+      "id": "perm-3",
+      "projectId": "project-1",
+      "userId": "user-3",
+      "role": "developer",
+      "permissions": [
+        "read",
+        "write"
+      ],
+      "grantedAt": "2024-01-01T00:00:00.000Z",
+      "grantedBy": "user-1"
+    },
+    {
+      "id": "perm-4",
+      "projectId": "project-1",
+      "userId": "user-4",
+      "role": "designer",
+      "permissions": [
+        "read",
+        "write"
+      ],
+      "grantedAt": "2024-01-01T00:00:00.000Z",
+      "grantedBy": "user-1"
+    },
+    {
+      "id": "perm-5",
+      "projectId": "project-2",
+      "userId": "user-2",
+      "role": "owner",
+      "permissions": [
+        "read",
+        "write",
+        "delete",
+        "manage_members",
+        "manage_settings"
+      ],
+      "grantedAt": "2024-02-01T00:00:00.000Z",
+      "grantedBy": "user-2"
+    },
+    {
+      "id": "perm-6",
+      "projectId": "project-2",
+      "userId": "user-4",
+      "role": "admin",
+      "permissions": [
+        "read",
+        "write",
+        "manage_members"
+      ],
+      "grantedAt": "2024-02-01T00:00:00.000Z",
+      "grantedBy": "user-2"
+    },
+    {
+      "id": "perm-7",
+      "projectId": "project-2",
+      "userId": "user-8",
+      "role": "developer",
+      "permissions": [
+        "read",
+        "write"
+      ],
+      "grantedAt": "2024-02-01T00:00:00.000Z",
+      "grantedBy": "user-2"
+    },
+    {
+      "id": "perm-8",
+      "projectId": "project-3",
+      "userId": "user-5",
+      "role": "owner",
+      "permissions": [
+        "read",
+        "write",
+        "delete",
+        "manage_members",
+        "manage_settings"
+      ],
+      "grantedAt": "2024-01-15T00:00:00.000Z",
+      "grantedBy": "user-5"
+    },
+    {
+      "id": "perm-9",
+      "projectId": "project-3",
+      "userId": "user-6",
+      "role": "admin",
+      "permissions": [
+        "read",
+        "write",
+        "manage_members"
+      ],
+      "grantedAt": "2024-01-15T00:00:00.000Z",
+      "grantedBy": "user-5"
+    },
+    {
+      "id": "perm-10",
+      "projectId": "project-3",
+      "userId": "user-7",
+      "role": "developer",
+      "permissions": [
+        "read",
+        "write"
+      ],
+      "grantedAt": "2024-01-15T00:00:00.000Z",
+      "grantedBy": "user-5"
+    },
+    {
+      "id": "perm-11",
+      "projectId": "project-4",
+      "userId": "user-7",
+      "role": "owner",
+      "permissions": [
+        "read",
+        "write",
+        "delete",
+        "manage_members",
+        "manage_settings"
+      ],
+      "grantedAt": "2024-03-01T00:00:00.000Z",
+      "grantedBy": "user-7"
+    },
+    {
+      "id": "perm-12",
+      "projectId": "project-4",
+      "userId": "user-5",
+      "role": "admin",
+      "permissions": [
+        "read",
+        "write",
+        "manage_members"
+      ],
+      "grantedAt": "2024-03-01T00:00:00.000Z",
+      "grantedBy": "user-7"
+    },
+    {
+      "id": "perm-13",
+      "projectId": "project-4",
+      "userId": "user-3",
+      "role": "developer",
+      "permissions": [
+        "read",
+        "write"
+      ],
+      "grantedAt": "2024-03-01T00:00:00.000Z",
+      "grantedBy": "user-7"
+    },
+    {
+      "id": "perm-14",
+      "projectId": "project-5",
+      "userId": "user-6",
+      "role": "owner",
+      "permissions": [
+        "read",
+        "write",
+        "delete",
+        "manage_members",
+        "manage_settings"
+      ],
+      "grantedAt": "2024-02-15T00:00:00.000Z",
+      "grantedBy": "user-6"
+    },
+    {
+      "id": "perm-15",
+      "projectId": "project-5",
+      "userId": "user-1",
+      "role": "admin",
+      "permissions": [
+        "read",
+        "write",
+        "manage_members"
+      ],
+      "grantedAt": "2024-02-15T00:00:00.000Z",
+      "grantedBy": "user-6"
+    },
+    {
+      "id": "perm-16",
+      "projectId": "project-5",
+      "userId": "user-2",
+      "role": "developer",
+      "permissions": [
+        "read",
+        "write"
+      ],
+      "grantedAt": "2024-02-15T00:00:00.000Z",
+      "grantedBy": "user-6"
+    }
+  ],
+  "projectInvitations": [
+    {
+      "id": "inv-1",
+      "projectId": "project-1",
+      "inviteeEmail": "newmember@example.com",
+      "inviteeName": "New Member",
+      "role": "developer",
+      "status": "pending",
+      "invitedBy": "user-1",
+      "invitedAt": "2024-01-05T00:00:00.000Z",
+      "expiresAt": "2024-01-12T00:00:00.000Z",
+      "message": "Welcome to the e-commerce platform project!"
+    },
+    {
+      "id": "inv-2",
+      "projectId": "project-2",
+      "inviteeEmail": "designer@example.com",
+      "inviteeName": "Senior Designer",
+      "role": "designer",
+      "status": "accepted",
+      "invitedBy": "user-2",
+      "invitedAt": "2024-02-05T00:00:00.000Z",
+      "acceptedAt": "2024-02-06T00:00:00.000Z",
+      "message": "Join our mobile app redesign team!"
+    },
+    {
+      "id": "inv-3",
+      "projectId": "project-3",
+      "inviteeEmail": "analyst@example.com",
+      "inviteeName": "Data Analyst",
+      "role": "developer",
+      "status": "declined",
+      "invitedBy": "user-5",
+      "invitedAt": "2024-01-20T00:00:00.000Z",
+      "declinedAt": "2024-01-21T00:00:00.000Z",
+      "declineReason": "Not available for this timeframe"
+    },
+    {
+      "id": "inv-4",
+      "projectId": "project-4",
+      "inviteeEmail": "architect@example.com",
+      "inviteeName": "Solutions Architect",
+      "role": "admin",
+      "status": "pending",
+      "invitedBy": "user-7",
+      "invitedAt": "2024-03-05T00:00:00.000Z",
+      "expiresAt": "2024-03-12T00:00:00.000Z",
+      "message": "Help us migrate to microservices architecture"
+    },
+    {
+      "id": "inv-5",
+      "projectId": "project-5",
+      "inviteeEmail": "support@example.com",
+      "inviteeName": "Support Specialist",
+      "role": "developer",
+      "status": "accepted",
+      "invitedBy": "user-6",
+      "invitedAt": "2024-02-20T00:00:00.000Z",
+      "acceptedAt": "2024-02-21T00:00:00.000Z",
+      "message": "Join our customer support portal project"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "user-2",
+      "projectId": "project-1",
+      "type": "task_assigned",
+      "title": "New task assigned",
+      "message": "You have been assigned to task 'Create registration form'",
+      "data": {
+        "taskId": "task-1",
+        "taskTitle": "Create registration form",
+        "assignedBy": "user-1"
+      },
+      "isRead": false,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "user-3",
+      "projectId": "project-1",
+      "type": "task_assigned",
+      "title": "New task assigned",
+      "message": "You have been assigned to task 'Implement search functionality'",
+      "data": {
+        "taskId": "task-5",
+        "taskTitle": "Implement search functionality",
+        "assignedBy": "user-1"
+      },
+      "isRead": false,
+      "createdAt": "2024-01-06T00:00:00.000Z"
+    },
+    {
+      "id": "notif-3",
+      "userId": "user-4",
+      "projectId": "project-2",
+      "type": "project_invitation",
+      "title": "Project invitation",
+      "message": "You have been invited to join 'Mobile App Redesign'",
+      "data": {
+        "invitationId": "inv-2",
+        "projectName": "Mobile App Redesign",
+        "invitedBy": "user-2",
+        "role": "designer"
+      },
+      "isRead": false,
+      "createdAt": "2024-02-05T00:00:00.000Z"
+    },
+    {
+      "id": "notif-4",
+      "userId": "user-3",
+      "projectId": "project-1",
+      "type": "task_completed",
+      "title": "Task completed",
+      "message": "Task 'Create registration form' has been completed",
+      "data": {
+        "taskId": "task-1",
+        "taskTitle": "Create registration form",
+        "completedBy": "user-2"
+      },
+      "isRead": true,
+      "createdAt": "2024-01-08T00:00:00.000Z"
+    },
+    {
+      "id": "notif-5",
+      "userId": "user-4",
+      "projectId": "project-2",
+      "type": "milestone_completed",
+      "title": "Milestone achieved",
+      "message": "Milestone 'UI Design Complete' has been completed",
+      "data": {
+        "milestoneId": "milestone-3",
+        "milestoneTitle": "UI Design Complete",
+        "completedBy": "user-4"
+      },
+      "isRead": false,
+      "createdAt": "2024-02-15T00:00:00.000Z"
+    },
+    {
+      "id": "notif-6",
+      "userId": "user-6",
+      "projectId": "project-3",
+      "type": "user_story_completed",
+      "title": "User story completed",
+      "message": "User story 'User Access Control' has been completed",
+      "data": {
+        "userStoryId": "us-14",
+        "userStoryTitle": "User Access Control",
+        "completedBy": "user-6"
+      },
+      "isRead": true,
+      "createdAt": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "id": "notif-7",
+      "userId": "user-7",
+      "projectId": "project-4",
+      "type": "milestone_completed",
+      "title": "Milestone achieved",
+      "message": "Milestone 'Architecture Design' has been completed",
+      "data": {
+        "milestoneId": "milestone-7",
+        "milestoneTitle": "Architecture Design",
+        "completedBy": "user-7"
+      },
+      "isRead": false,
+      "createdAt": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "id": "notif-8",
+      "userId": "user-1",
+      "projectId": "project-1",
+      "type": "project_created",
+      "title": "New project created",
+      "message": "Project 'E-commerce Platform' has been created",
+      "data": {
+        "projectId": "project-1",
+        "projectName": "E-commerce Platform",
+        "createdBy": "user-1"
+      },
+      "isRead": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "payment-1",
+      "userId": "user-1",
+      "amount": 12.00,
+      "currency": "USD",
+      "plan": "premium",
+      "status": "completed",
+      "paymentMethod": "credit_card",
+      "transactionId": "txn_1234567890",
+      "invoiceUrl": "https://example.com/invoices/inv_001.pdf",
+      "description": "Suscripción Premium - Mes de Noviembre 2024",
+      "createdAt": "2024-11-01T00:00:00.000Z"
+    },
+    {
+      "id": "payment-2",
+      "userId": "user-1",
+      "amount": 12.00,
+      "currency": "USD",
+      "plan": "premium",
+      "status": "completed",
+      "paymentMethod": "credit_card",
+      "transactionId": "txn_1234567891",
+      "invoiceUrl": "https://example.com/invoices/inv_002.pdf",
+      "description": "Suscripción Premium - Mes de Octubre 2024",
+      "createdAt": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "id": "payment-3",
+      "userId": "user-1",
+      "amount": 12.00,
+      "currency": "USD",
+      "plan": "premium",
+      "status": "completed",
+      "paymentMethod": "credit_card",
+      "transactionId": "txn_1234567892",
+      "invoiceUrl": "https://example.com/invoices/inv_003.pdf",
+      "description": "Suscripción Premium - Mes de Septiembre 2024",
+      "createdAt": "2024-09-01T00:00:00.000Z"
+    },
+    {
+      "id": "payment-4",
+      "userId": "user-4",
+      "amount": 12.00,
+      "currency": "USD",
+      "plan": "premium",
+      "status": "completed",
+      "paymentMethod": "paypal",
+      "transactionId": "txn_9876543210",
+      "invoiceUrl": "https://example.com/invoices/inv_004.pdf",
+      "description": "Suscripción Premium - Mes de Noviembre 2024",
+      "createdAt": "2024-11-01T00:00:00.000Z"
+    },
+    {
+      "id": "payment-5",
+      "userId": "user-2",
+      "amount": 12.00,
+      "currency": "USD",
+      "plan": "premium",
+      "status": "pending",
+      "paymentMethod": "credit_card",
+      "transactionId": "txn_5555555555",
+      "invoiceUrl": "",
+      "description": "Suscripción Premium - Mes de Noviembre 2024",
+      "createdAt": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "id": "payment-6",
+      "userId": "user-1",
+      "amount": 12.00,
+      "currency": "USD",
+      "plan": "premium",
+      "status": "failed",
+      "paymentMethod": "credit_card",
+      "transactionId": "txn_1234567893",
+      "invoiceUrl": "",
+      "description": "Suscripción Premium - Mes de Agosto 2024",
+      "createdAt": "2024-08-01T00:00:00.000Z"
+    }
+  ],
+  "retrospectives": [
+    {
+      "id": "retro-1",
+      "sprintId": "sprint-1",
+      "projectId": "project-1",
+      "sprintName": "Sprint 1 - MVP Development",
+      "date": "2024-03-15T00:00:00.000Z",
+      "teamMood": "great",
+      "whatWentWell": [
+        "Excellent team collaboration",
+        "All user stories completed on time",
+        "Good code quality and peer reviews",
+        "Clear communication with stakeholders"
+      ],
+      "whatToImprove": [
+        "Better estimation of complex tasks",
+        "More frequent stand-ups",
+        "Improve test coverage"
+      ],
+      "actionItems": [
+        {
+          "description": "Schedule daily stand-ups at 9 AM",
+          "assignedTo": "user-1",
+          "status": "completed"
+        },
+        {
+          "description": "Set up automated testing pipeline",
+          "assignedTo": "user-3",
+          "status": "in_progress"
+        },
+        {
+          "description": "Create estimation guidelines document",
+          "assignedTo": "user-2",
+          "status": "not_started"
+        }
+      ],
+      "createdAt": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "id": "retro-2",
+      "sprintId": "sprint-2",
+      "projectId": "project-1",
+      "sprintName": "Sprint 2 - User Authentication",
+      "date": "2024-03-29T00:00:00.000Z",
+      "teamMood": "good",
+      "whatWentWell": [
+        "Implemented OAuth successfully",
+        "Good documentation",
+        "Team morale is high"
+      ],
+      "whatToImprove": [
+        "Reduce technical debt",
+        "Better sprint planning",
+        "Improve CI/CD pipeline"
+      ],
+      "actionItems": [
+        {
+          "description": "Dedicate 20% of sprint to refactoring",
+          "assignedTo": "user-1",
+          "status": "in_progress"
+        },
+        {
+          "description": "Optimize Docker build process",
+          "assignedTo": "user-3",
+          "status": "not_started"
+        }
+      ],
+      "createdAt": "2024-03-29T00:00:00.000Z"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "meeting-1",
+      "title": "Daily Standup",
+      "type": "daily",
+      "date": "2024-11-15T09:00:00.000Z",
+      "time": "09:00",
+      "duration": 15,
+      "projectId": "project-1",
+      "attendees": ["user-1", "user-2", "user-3"],
+      "status": "scheduled",
+      "aiGenerated": false,
+      "createdAt": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "id": "meeting-2",
+      "title": "Sprint Planning - Sprint 3",
+      "type": "planning",
+      "date": "2024-11-18T10:00:00.000Z",
+      "time": "10:00",
+      "duration": 120,
+      "sprintId": "sprint-3",
+      "projectId": "project-1",
+      "attendees": ["user-1", "user-2", "user-3", "user-4"],
+      "status": "scheduled",
+      "aiGenerated": false,
+      "createdAt": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "id": "meeting-3",
+      "title": "Sprint Review - Sprint 2",
+      "type": "review",
+      "date": "2024-11-20T14:00:00.000Z",
+      "time": "14:00",
+      "duration": 90,
+      "sprintId": "sprint-2",
+      "projectId": "project-1",
+      "attendees": ["user-1", "user-2", "user-3", "user-4", "user-5"],
+      "status": "scheduled",
+      "aiGenerated": false,
+      "createdAt": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "id": "meeting-4",
+      "title": "Retrospectiva - Sprint 2",
+      "type": "retrospective",
+      "date": "2024-11-20T16:00:00.000Z",
+      "time": "16:00",
+      "duration": 60,
+      "sprintId": "sprint-2",
+      "projectId": "project-1",
+      "attendees": ["user-1", "user-2", "user-3"],
+      "status": "scheduled",
+      "aiGenerated": false,
+      "createdAt": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "id": "meeting-5",
+      "title": "Daily Standup",
+      "type": "daily",
+      "date": "2024-11-16T09:00:00.000Z",
+      "time": "09:00",
+      "duration": 15,
+      "projectId": "project-1",
+      "attendees": ["user-1", "user-2", "user-3"],
+      "status": "completed",
+      "aiGenerated": false,
+      "createdAt": "2024-11-14T00:00:00.000Z"
+    }
+  ]
+}
